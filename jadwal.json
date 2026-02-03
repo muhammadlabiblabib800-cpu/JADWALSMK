@@ -1,0 +1,554 @@
+{
+  "info": {
+    "sekolah": "SMK Muhammadiyah 10 Mantup",
+    "semester": "Genap",
+    "tahun_ajaran": "2025-2026",
+    "update_terakhir": "2025-01-01"
+  },
+
+  "X": {
+    "TKR": {
+      "Senin": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:30", "durasi": "30 menit", "mata_pelajaran": "Apel Pagi", "guru": "Tergantung"},
+        {"jam_mulai": "07:30", "jam_selesai": "09:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "Matematika", "guru": "Pak Adi"},
+        {"jam_mulai": "09:00", "jam_selesai": "09:45", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:45", "jam_selesai": "11:15", "durasi": "1 jam 30 menit", "mata_pelajaran": "PPKN", "guru": "Bu Yeni"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:00", "durasi": "45 menit", "mata_pelajaran": "Produktif TKR", "guru": "Pak Pundra"},
+        {"jam_mulai": "12:00", "jam_selesai": "12:30", "durasi": "30 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:30", "jam_selesai": "14:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKR", "guru": "Pak Pundra"}
+      ],
+      "Selasa": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "IPAS", "guru": "Bu Ina"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKR", "guru": "Pak Nanag"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:00", "durasi": "45 menit", "mata_pelajaran": "Produktif TKR", "guru": "Pak Nanag"},
+        {"jam_mulai": "13:00", "jam_selesai": "13:45", "durasi": "45 menit", "mata_pelajaran": "Bahasa Arab", "guru": "Ustadz Haidar"}
+      ],
+      "Rabu": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKR", "guru": "Pak Nanag"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "Bahasa Inggris", "guru": "Bu Fatma"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "10:45", "durasi": "45 menit", "mata_pelajaran": "Bahasa Jawa", "guru": "Bu Fatma"},
+        {"jam_mulai": "10:45", "jam_selesai": "11:30", "durasi": "45 menit", "mata_pelajaran": "Bahasa Jawa", "guru": "Bu Atus"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Sri Handayani"}
+      ],
+      "Kamis": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Sejarah", "guru": "Bu Yeni"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "BK", "guru": "Bu Jannah"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Informatika", "guru": "Pak Rahmat"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Informatika", "guru": "Pak Rahmat"}
+      ],
+      "Jumat": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:10", "durasi": "1 jam 10 menit", "mata_pelajaran": "PJOK", "guru": "Pak Ekhsan"},
+        {"jam_mulai": "08:10", "jam_selesai": "08:45", "durasi": "35 menit", "mata_pelajaran": "Seni Budaya", "guru": "Bu Atus"},
+        {"jam_mulai": "08:45", "jam_selesai": "09:30", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:30", "jam_selesai": "10:05", "durasi": "35 menit", "mata_pelajaran": "Seni Budaya", "guru": "Bu Atus"},
+        {"jam_mulai": "10:05", "jam_selesai": "11:15", "durasi": "1 jam 10 menit", "mata_pelajaran": "Produktif TKR", "guru": "Pak Pundra"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:15", "durasi": "1 jam", "mata_pelajaran": "Sholat", "guru": "Juamat"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:25", "durasi": "1 jam 10 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"},
+        {"jam_mulai": "13:25", "jam_selesai": "14:00", "durasi": "35 menit", "mata_pelajaran": "KeMuhammadiyahan", "guru": "Pak Amru"}
+      ]
+    },
+
+    "TPM": {
+      "Senin": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:30", "durasi": "30 menit", "mata_pelajaran": "Apel Pagi", "guru": "Tergantung"},
+        {"jam_mulai": "07:30", "jam_selesai": "09:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Inggris", "guru": "Pak Aan"},
+        {"jam_mulai": "09:00", "jam_selesai": "09:45", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:45", "jam_selesai": "12:00", "durasi": "2 jam 15 menit", "mata_pelajaran": "IPAS", "guru": "Bu Ina"},
+        {"jam_mulai": "12:00", "jam_selesai": "12:30", "durasi": "30 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:30", "jam_selesai": "14:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "PPKN", "guru": "Bu Yeni"}
+      ],
+      "Selasa": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Sri Handayani"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "10:45", "durasi": "45 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"},
+        {"jam_mulai": "10:45", "jam_selesai": "11:30", "durasi": "45 menit", "mata_pelajaran": "BK", "guru": "Bu Jannah"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TPM", "guru": "Pak Surya"}
+      ],
+      "Rabu": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "Produktif TPM", "guru": "Pak Surya"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Matematika", "guru": "Pak adi"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Informatika", "guru": "Pak Aan"}
+      ],
+      "Kamis": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TPM", "guru": "Pak Surya"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "Sejarah", "guru": "Buyeni"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "10:45", "durasi": "45 menit", "mata_pelajaran": "Sejarah", "guru": "Bu Yeni"},
+        {"jam_mulai": "10:45", "jam_selesai": "11:30", "durasi": "45 menit", "mata_pelajaran": "Bahasa Arab", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:00", "durasi": "45 menit", "mata_pelajaran": "KeMuhammadiyahan", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "13:00", "jam_selesai": "13:45", "durasi": "45 menit", "mata_pelajaran": "Bahasa Jawa", "guru": "Bu Atus"}
+      ],
+      "Jumat": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:10", "durasi": "1 jam 10 menit", "mata_pelajaran": "Seni Budaya", "guru": "Bu Atus"},
+        {"jam_mulai": "08:10", "jam_selesai": "08:45", "durasi": "35 menit", "mata_pelajaran": "PJOK", "guru": "Pak Ekhsan"},
+        {"jam_mulai": "08:45", "jam_selesai": "09:30", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:30", "jam_selesai": "10:05", "durasi": "35 menit", "mata_pelajaran": "PJOK", "guru": "Pak Ekhsan"},
+        {"jam_mulai": "10:05", "jam_selesai": "11:15", "durasi": "1 jam 10 menit", "mata_pelajaran": "Produktif TPM", "guru": "Pak Surya"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:15", "durasi": "1 jam", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "12:50", "durasi": "35 menit", "mata_pelajaran": "Produktif TPM", "guru": "Pak Surya"},
+        {"jam_mulai": "12:50", "jam_selesai": "14:00", "durasi": "1 jam 10 menit", "mata_pelajaran": "Informatika", "guru": "Pak Aan"}
+      ]
+    },
+
+    "TKJ": {
+      "Senin": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:30", "durasi": "30 menit", "mata_pelajaran": "Apel Pagi", "guru": "Tergantung"},
+        {"jam_mulai": "07:30", "jam_selesai": "09:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"},
+        {"jam_mulai": "09:00", "jam_selesai": "09:45", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:45", "jam_selesai": "12:00", "durasi": "2 jam 15 menit", "mata_pelajaran": "Produktif TKJ", "guru": "Pak Sigit"},
+        {"jam_mulai": "12:00", "jam_selesai": "12:30", "durasi": "30 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:30", "jam_selesai": "14:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKJ", "guru": "Pak Sigit"}
+      ],
+      "Selasa": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "Produktif TKJ", "guru": "Pak Rahmad"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Informatika", "guru": "Pak Rahmad"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Informatika", "guru": "Pak Rahmad"}
+      ],
+      "Rabu": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "PJOK", "guru": "Pak Nanag"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "IPAS", "guru": "Bu Ina"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Sri"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Inggris", "guru": "Bu Fatma"}
+      ],
+      "Kamis": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "IPAS", "guru": "Bu Ina"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "Bahasa Arab", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "10:45", "durasi": "45 menit", "mata_pelajaran": "KeMuhammadiyahan", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "10:45", "jam_selesai": "11:30", "durasi": "45 menit", "mata_pelajaran": "BK", "guru": "Bu Jannah"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Sejarah", "guru": "Bu Yeni"}
+      ],
+      "Jumat": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:10", "durasi": "1 jam 10 menit", "mata_pelajaran": "Produktif TKJ", "guru": "Pak Rahmad"},
+        {"jam_mulai": "08:10", "jam_selesai": "08:45", "durasi": "35 menit", "mata_pelajaran": "PPKN", "guru": "Bu yeni"},
+        {"jam_mulai": "08:45", "jam_selesai": "09:30", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:30", "jam_selesai": "10:05", "durasi": "35 menit", "mata_pelajaran": "PPKN", "guru": "Bu Yeni"},
+        {"jam_mulai": "10:05", "jam_selesai": "11:15", "durasi": "1 jam 10 menit", "mata_pelajaran": "Seni Budaya", "guru": "Bu Atus"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:15", "durasi": "1 jam", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "12:50", "durasi": "35 menit", "mata_pelajaran": "Bahasa jawa", "guru": "Bu Atus"},
+        {"jam_mulai": "12:50", "jam_selesai": "14:00", "durasi": "1 jam 10 menit", "mata_pelajaran": "Matematika", "guru": "Pak Fauzi"}
+      ]
+    },
+
+    "DPB": {
+      "Senin": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:30", "durasi": "30 menit", "mata_pelajaran": "Apel Pagi", "guru": "Tergantung"},
+        {"jam_mulai": "07:30", "jam_selesai": "09:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Inggris", "guru": "Bu Fatma"},
+        {"jam_mulai": "09:00", "jam_selesai": "09:45", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:45", "jam_selesai": "12:00", "durasi": "2 jam 15 menit", "mata_pelajaran": "Produktif DPB", "guru": "Bu Titin"},
+        {"jam_mulai": "12:00", "jam_selesai": "12:30", "durasi": "30 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:30", "jam_selesai": "14:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bhasa Indonesia", "guru": "Bu Sri Hnadayani"}
+      ],
+      "Selasa": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "Bahasa Arab", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "IPAS", "guru": "Bu Ina"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Sejarah", "guru": "Bu Yeni"}
+      ],
+      "Rabu": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Informatika", "guru": "Pak Aan"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "Produktif DPB", "guru": "Bu Titin"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif DPB", "guru": "Bu Titin"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Pendidikan Pancasila", "guru": "Pak Sudirman, S.Pd."},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Matematika", "guru": "Bu Atik"}
+      ],
+      "Kamis": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Informatika", "guru": "Pak Aan"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "IPAS", "guru": "Bu Ina"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Seni Budaya", "guru": "Bu Atus"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:00", "durasi": "45 menit", "mata_pelajaran": "Bahasa Jawa", "guru": "Bu Atus"},
+        {"jam_mulai": "13:00", "jam_selesai": "13:45", "durasi": "45 menit", "mata_pelajaran": "Kemuhammadiyahan", "guru": "Ustadz Haidar"}
+      ],
+      "Jumat": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:10", "durasi": "1 jam 10 menit", "mata_pelajaran": "PJOK", "guru": "Pak Nanag"},
+        {"jam_mulai": "08:10", "jam_selesai": "08:45", "durasi": "35 menit", "mata_pelajaran": "Produktif DPB", "guru": "Bu Titin"},
+        {"jam_mulai": "08:45", "jam_selesai": "09:30", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:30", "jam_selesai": "11:15", "durasi": "1 jam 45 menit", "mata_pelajaran": "Produktif DPB", "guru": "Bu Titin"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:15", "durasi": "1 jam", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:25", "durasi": "1 jam 10 menit", "mata_pelajaran": "PPKN", "guru": "Bu Yeni"},
+        {"jam_mulai": "13:25", "jam_selesai": "14:00", "durasi": "35 menit", "mata_pelajaran": "BK", "guru": "Bu Janah"}
+      ]
+    }
+  },
+
+  "XI": {
+    "TKR": {
+      "Senin": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:30", "durasi": "30 menit", "mata_pelajaran": "Apel Pagi", "guru": "Tergantung"},
+        {"jam_mulai": "07:30", "jam_selesai": "09:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "PKK", "guru": "Bu Sri"},
+        {"jam_mulai": "09:00", "jam_selesai": "09:45", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:45", "jam_selesai": "12:00", "durasi": "2 jam 15 menit", "mata_pelajaran": "Produktif TKR Lanjutan", "guru": "Pak Hafid"},
+        {"jam_mulai": "12:00", "jam_selesai": "12:30", "durasi": "30 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:30", "jam_selesai": "14:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "PABP", "guru": "Ustadz Haidar"}
+      ],
+      "Selasa": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:45", "durasi": "45 menit", "mata_pelajaran": "Fisika Teknik", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "07:45", "jam_selesai": "09:15", "durasi": "1 jam 30 menit", "mata_pelajaran": "Sejarah", "guru": "Bu Yeni"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Inggris", "guru": "Pak Bambang"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKR Lanjutan", "guru": "Pak Pundra"}
+      ],
+      "Rabu": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "PJOK", "guru": "Bu Silvi"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "Kemuhammadiyahan", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Matematika", "guru": "Pak Munir"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:00", "durasi": "45 menit", "mata_pelajaran": "Bahasa Jawa", "guru": "Bu Atus"},
+        {"jam_mulai": "13:00", "jam_selesai": "13:45", "durasi": "45 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Sri Handayani"}
+      ],
+      "Kamis": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "Produktif TKR Lanjutan", "guru": "Pak Hafid"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKR Lanjutan", "guru": "Pak Pundra"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "IPAS", "guru": "Bu Ina"}
+      ],
+      "Jumat": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:45", "durasi": "1 jam 45 menit", "mata_pelajaran": "MPP", "guru": "Pak Hafid"},
+        {"jam_mulai": "08:45", "jam_selesai": "09:30", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:30", "jam_selesai": "10:40", "durasi": "1 jam 10 menit", "mata_pelajaran": "PPKN", "guru": "Bu Silvi"},
+        {"jam_mulai": "10:40", "jam_selesai": "11:15", "durasi": "35 menit", "mata_pelajaran": "Produktif TKR Lanjutan", "guru": "Pak Gilang"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:15", "durasi": "1 jam", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "14:00", "durasi": "1 jam 45 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Gilang"}
+      ]
+    },
+
+    "TPM": {
+      "Senin": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:30", "durasi": "30 menit", "mata_pelajaran": "Apel Pagi", "guru": "Tergantung"},
+        {"jam_mulai": "07:30", "jam_selesai": "09:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "PJOK", "guru": "Pak Nanag"},
+        {"jam_mulai": "09:00", "jam_selesai": "09:45", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:45", "jam_selesai": "11:15", "durasi": "1 jam 30 menit", "mata_pelajaran": "Matematika", "guru": "Pak Adi"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:00", "durasi": "45 menit", "mata_pelajaran": "MPP", "guru": "Pak Surya"},
+        {"jam_mulai": "12:00", "jam_selesai": "12:30", "durasi": "30 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:30", "jam_selesai": "14:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "MPP", "guru": "Pak Surya"}
+      ],
+      "Selasa": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Fisika Teknik", "guru": "Pak Heru Prasetyo, S.Pd."},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Adi"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Adi"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Adi"}
+      ],
+      "Rabu": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "PKK", "guru": "Bu Sri Handayani"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Ina"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Adi"}
+      ],
+      "Kamis": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Adi"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Adi"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Inggris", "guru": "Bu Fatma"}
+      ],
+      "Jumat": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:10", "durasi": "1 jam 10 menit", "mata_pelajaran": "PJOK", "guru": "Bu Silvi"},
+        {"jam_mulai": "08:10", "jam_selesai": "08:45", "durasi": "35 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"},
+        {"jam_mulai": "08:45", "jam_selesai": "09:30", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:30", "jam_selesai": "10:05", "durasi": "35 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"},
+        {"jam_mulai": "10:05", "jam_selesai": "11:15", "durasi": "1 jam 10 menit", "mata_pelajaran": "Sejarah", "guru": "Bu Yeni"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:15", "durasi": "1 jam", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "12:50", "durasi": "35 menit", "mata_pelajaran": "Kemuhammadiyahan", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "12:50", "jam_selesai": "13:25", "durasi": "35 menit", "mata_pelajaran": "Bahasa arab", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "13:25", "jam_selesai": "14:00", "durasi": "35 menit", "mata_pelajaran": "Bahasa Jawa", "guru": "Bu Atus"}
+      ]
+    },
+
+    "TKJ": {
+      "Senin": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:30", "durasi": "30 menit", "mata_pelajaran": "Apel Pagi", "guru": "Tergantung"},
+        {"jam_mulai": "07:30", "jam_selesai": "09:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Rahmad"},
+        {"jam_mulai": "09:00", "jam_selesai": "09:45", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "sholat Dhuha"},
+        {"jam_mulai": "09:45", "jam_selesai": "11:15", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKj Lanjutan", "guru": "Pak Rahmad"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:00", "durasi": "45 menit", "mata_pelajaran": "MPP", "guru": "Pak Aan"},
+        {"jam_mulai": "12:00", "jam_selesai": "12:30", "durasi": "30 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "10:00", "jam_selesai": "10:45", "durasi": "45 menit", "mata_pelajaran": "MPP", "guru": "Pak Aan"}
+      ],
+      "Selasa": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "PJOK", "guru": "Bu Silvi"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "PKK", "guru": "Bu Sri Handayani"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istrahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "PKK", "guru": "Bu Sri Handayani"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"}
+      ],
+      "Rabu": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Sejarah", "guru": "Bu Yeni"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "Bahasa Inggris", "guru": "Pak Aan"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "10:45", "durasi": "45 menit", "mata_pelajaran": "Bahasa Inggris", "guru": "Pak Aan"},
+        {"jam_mulai": "10:45", "jam_selesai": "11:30", "durasi": "45 menit", "mata_pelajaran": "PPKN", "guru": "Bu Silvi"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:00", "durasi": "45 menit", "mata_pelajaran": "PPKN", "guru": "Bu Silvi"},
+        {"jam_mulai": "13:00", "jam_selesai": "13:45", "durasi": "45 menit", "mata_pelajaran": "Bahasa Jawa", "guru": "Bu Atus"}
+      ],
+      "Kamis": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:45", "durasi": "45 menit", "mata_pelajaran": "Bahasa Arab", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "07:45", "jam_selesai": "08:30", "durasi": "45 menit", "mata_pelajaran": "Kemuhammadiyahan", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Fakhrul"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Fakhrul"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Matematika", "guru": "Pak Fauzi"}
+      ],
+      "Jumat": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:10", "durasi": "1 jam 10 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Ina"},
+        {"jam_mulai": "08:10", "jam_selesai": "08:45", "durasi": "35 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Rahmad"},
+        {"jam_mulai": "08:45", "jam_selesai": "09:30", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:30", "jam_selesai": "11:15", "durasi": "1 jam 45 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Rahmad"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:15", "durasi": "1 jam", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "14:00", "durasi": "1 jam 45 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Fakhrul"}
+      ]
+    },
+
+    "DPB": {
+      "Senin": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:30", "durasi": "30 menit", "mata_pelajaran": "Apel Pagi", "guru": "Tergantung"},
+        {"jam_mulai": "07:30", "jam_selesai": "09:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "PJOK", "guru": "Pak Nanag"},
+        {"jam_mulai": "09:00", "jam_selesai": "09:45", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:45", "jam_selesai": "12:00", "durasi": "2 jam 15 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"},
+        {"jam_mulai": "12:00", "jam_selesai": "12:30", "durasi": "30 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:30", "jam_selesai": "14:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"}
+      ],
+      "Selasa": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Matematika", "guru": "Pak Adi"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"}
+      ],
+      "Rabu": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "PKK", "guru": "Bu Sri Handayani"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Ina"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"}
+      ],
+      "Kamis": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "MPP", "guru": "Bu Silvi"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Inggris", "guru": "Bu Fatma"}
+      ],
+      "Jumat": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:10", "durasi": "1 jam 10 menit", "mata_pelajaran": "PPKN", "guru": "Bu Silvi"},
+        {"jam_mulai": "08:10", "jam_selesai": "08:45", "durasi": "35 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"},
+        {"jam_mulai": "08:45", "jam_selesai": "09:30", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:30", "jam_selesai": "10:05", "durasi": "35 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"},
+        {"jam_mulai": "10:05", "jam_selesai": "11:15", "durasi": "1 jam 10 menit", "mata_pelajaran": "Sejarah", "guru": "Bu Yeni"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:15", "durasi": "1 jam", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "12:50", "durasi": "35 menit", "mata_pelajaran": "Kemuhammadiyahan", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "12:50", "jam_selesai": "13:25", "durasi": "35 menit", "mata_pelajaran": "Bahasa Arab", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "13:25", "jam_selesai": "14:00", "durasi": "35 menit", "mata_pelajaran": "Bahsa Jawa", "guru": "Bu Atus"}
+      ]
+    }
+  },
+
+  "XII": {
+    "TKR": {
+      "Senin": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:30", "durasi": "30 menit", "mata_pelajaran": "Apel Pagi", "guru": "Tergantung"},
+        {"jam_mulai": "07:30", "jam_selesai": "09:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "MPP", "guru": "Pak Pundra"},
+        {"jam_mulai": "09:00", "jam_selesai": "09:45", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:45", "jam_selesai": "10:30", "durasi": "45 menit", "mata_pelajaran": "MPP", "guru": "Pak Pundra"},
+        {"jam_mulai": "10:30", "jam_selesai": "12:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"},
+        {"jam_mulai": "12:00", "jam_selesai": "12:30", "durasi": "30 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:30", "jam_selesai": "14:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKR Lanjutan", "guru": "Pak Hafid"}
+      ],
+      "Selasa": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "Produktif TKR Lanjutan", "guru": "Pak Pundra"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKR Lanjutan", "guru": "Pak Hafid"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKR Lanjutan ", "guru": "Pak Hafid"}
+      ],
+      "Rabu": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Fatma"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "Bhasa Jawa", "guru": "Bu Atus"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKR Lanjutan ", "guru": "Pak Pundra"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKR Lanjutan", "guru": "Pak Pundra"}
+      ],
+      "Kamis": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "Produktif TKR Lnjutan", "guru": "Pak Pundra"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKR Lanjutan ", "guru": "Pak Hafid"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Matematika", "guru": "Pak Adi"}
+      ],
+      "Jumat": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:10", "durasi": "1 jam 10 menit", "mata_pelajaran": "Bahasa Inggris", "guru": "Bu Ftma"},
+        {"jam_mulai": "08:10", "jam_selesai": "08:45", "durasi": "35 menit", "mata_pelajaran": "PPKN", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "08:45", "jam_selesai": "09:30", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:30", "jam_selesai": "10:05", "durasi": "35 menit", "mata_pelajaran": "PPKN", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "10:05", "jam_selesai": "10:40", "durasi": "35 menit", "mata_pelajaran": "Kemuhammadiyahan", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "10:40", "jam_selesai": "11:15", "durasi": "35 menit", "mata_pelajaran": "Bahasa Arab", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:15", "durasi": "1 jam", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "14:00", "durasi": "1 jam 45 menit", "mata_pelajaran": "Produktif TKR Lanjutan", "guru": "Pak Pundra"}
+      ]
+    },
+
+    "TPM": {
+      "Senin": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:30", "durasi": "30 menit", "mata_pelajaran": "Apel Pgi", "guru": "Tergantung"},
+        {"jam_mulai": "07:30", "jam_selesai": "09:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Surya"},
+        {"jam_mulai": "09:00", "jam_selesai": "09:45", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:45", "jam_selesai": "11:15", "durasi": "1 jam 30 menit", "mata_pelajaran": "Matematika", "guru": "Pak Munir"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:00", "durasi": "45 menit", "mata_pelajaran": "Kemuhammadiyahan", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "12:00", "jam_selesai": "12:30", "durasi": "30 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:30", "jam_selesai": "14:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Adi"}
+      ],
+      "Selasa": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "MPP", "guru": "Pak Surya"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Surya"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Inggris", "guru": "Bu Fatma"}
+      ],
+      "Rabu": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Adi"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Surya"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Surya"}
+      ],
+      "Kamis": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"},
+        {"jam_mulai": "08:30", "jam_selesai": "09:15", "durasi": "45 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Surya"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Surya"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TPM Lanjutan", "guru": "Pak Surya"}
+      ],
+      "Jumat": [
+        {"jam_mulai": "07:00", "jam_selesai": "08:10", "durasi": "1 jam 10 menit", "mata_pelajaran": "PPKN", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "08:10", "jam_selesai": "08:45", "durasi": "35 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Fatma"},
+        {"jam_mulai": "08:45", "jam_selesai": "09:30", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:30", "jam_selesai": "10:05", "durasi": "35 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Fatma"},
+        {"jam_mulai": "10:05", "jam_selesai": "11:15", "durasi": "1 jam 10 menit", "mata_pelajaran": "PKK", "guru": "Pak Hafid"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:15", "durasi": "1 jam", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "12:50", "durasi": "35 menit", "mata_pelajaran": "PKK", "guru": "Pak Hafid"},
+        {"jam_mulai": "12:50", "jam_selesai": "13:25", "durasi": "35 menit", "mata_pelajaran": "Bahasa Jawa", "guru": "Bu Atus"},
+        {"jam_mulai": "13:25", "jam_selesai": "14:00", "durasi": "35 menit", "mata_pelajaran": "Bahasa Arab", "guru": "Ustadz Haidar"}
+      ]
+    },
+
+    "TKJ": {
+      "Senin": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:30", "durasi": "30 menit", "mata_pelajaran": "Apel Pagi", "guru": "Tergantung"},
+        {"jam_mulai": "07:30", "jam_selesai": "09:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "PKK", "guru": "Pak Sigit"},
+        {"jam_mulai": "09:00", "jam_selesai": "09:45", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "sholat Dhuha"},
+        {"jam_mulai": "09:45", "jam_selesai": "11:15", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Fatma"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:00", "durasi": "45 menit", "mata_pelajaran": "Produktif TKj Lanjutan", "guru": "Pak Rhamad"},
+        {"jam_mulai": "12:00", "jam_selesai": "12:30", "durasi": "30 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:30", "jam_selesai": "14:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Rahmad"}
+      ],
+      "Selasa": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "MPP", "guru": "Pak Aan"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Fakhrul"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Fakhrul"}
+      ],
+      "Rabu": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:45", "durasi": "45 menit", "mata_pelajaran": "PKK", "guru": "Pak Sigit"},
+        {"jam_mulai": "07:45", "jam_selesai": "09:15", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Fakhrul"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "10:45", "durasi": "45 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Fakhrul"},
+        {"jam_mulai": "10:45", "jam_selesai": "11:30", "durasi": "45 menit", "mata_pelajaran": "Bahasa Arab", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "PPKN", "guru": "Ustadz Haidar"}
+      ],
+      "Kamis": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:45", "durasi": "45 menit", "mata_pelajaran": "Bahasa Jawa", "guru": "Bu Atus"},
+        {"jam_mulai": "07:45", "jam_selesai": "09:15", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Inggris", "guru": "Bu Ftma"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Matematika", "guru": "Pak Fauzi"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Dian Permatasari, M.Pd."},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"}
+      ],
+      "Jumat": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:35", "durasi": "35 menit", "mata_pelajaran": "Kemuhammadiyahan", "guru": "Pak Amru"},
+        {"jam_mulai": "07:35", "jam_selesai": "08:45", "durasi": "1 jam 10 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Fakhrul"},
+        {"jam_mulai": "08:45", "jam_selesai": "09:30", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:30", "jam_selesai": "11:15", "durasi": "1 jam 45 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Fakhrul"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:15", "durasi": "1 jam", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "14:00", "durasi": "1 jam 45 menit", "mata_pelajaran": "Produktif TKJ Lanjutan", "guru": "Pak Rahmad"}
+      ]
+    },
+
+    "DPB": {
+      "Senin": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:30", "durasi": "30 menit", "mata_pelajaran": "Apel Pagi", "guru": "Tergantung"},
+        {"jam_mulai": "07:30", "jam_selesai": "09:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "PKK", "guru": "Pak Sigit"},
+        {"jam_mulai": "09:00", "jam_selesai": "09:45", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "sholat Dhuha"},
+        {"jam_mulai": "09:45", "jam_selesai": "11:15", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Fatma"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:00", "durasi": "45 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"},
+        {"jam_mulai": "12:00", "jam_selesai": "12:30", "durasi": "30 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:30", "jam_selesai": "14:00", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"}
+      ],
+      "Selasa": [
+        {"jam_mulai": "07:00", "jam_selesai": "09:15", "durasi": "2 jam 15 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"}
+      ],
+      "Rabu": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:45", "durasi": "45 menit", "mata_pelajaran": "PKK", "guru": "Pak Sigit"},
+        {"jam_mulai": "07:45", "jam_selesai": "09:15", "durasi": "1 jam 30 menit", "mata_pelajaran": "MPP", "guru": "Bu Titin"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "10:45", "durasi": "45 menit", "mata_pelajaran": "MPP", "guru": "Bu Titin"},
+        {"jam_mulai": "10:45", "jam_selesai": "11:30", "durasi": "45 menit", "mata_pelajaran": "Bahasa Arab", "guru": "Ustadz Haidar"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "PPKN", "guru": "Ustadz Haidar"}
+      ],
+      "Kamis": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:45", "durasi": "45 menit", "mata_pelajaran": "Bahasa Jawa", "guru": "Bu Atus"},
+        {"jam_mulai": "07:45", "jam_selesai": "09:15", "durasi": "1 jam 30 menit", "mata_pelajaran": "Bahasa Inggris", "guru": "Bu Ftma"},
+        {"jam_mulai": "09:15", "jam_selesai": "10:00", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "10:00", "jam_selesai": "11:30", "durasi": "1 jam 30 menit", "mata_pelajaran": "Matematika", "guru": "Pak Fauzi"},
+        {"jam_mulai": "11:30", "jam_selesai": "12:15", "durasi": "45 menit", "mata_pelajaran": "Bahasa Indonesia", "guru": "Bu Dian Permatasari, M.Pd."},
+        {"jam_mulai": "12:15", "jam_selesai": "13:45", "durasi": "1 jam 30 menit", "mata_pelajaran": "PABP", "guru": "Pak Amru"}
+      ],
+      "Jumat": [
+        {"jam_mulai": "07:00", "jam_selesai": "07:35", "durasi": "35 menit", "mata_pelajaran": "Kemuhammadiyahan", "guru": "Pak Amru"},
+        {"jam_mulai": "07:35", "jam_selesai": "08:45", "durasi": "1 jam 10 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"},
+        {"jam_mulai": "08:45", "jam_selesai": "09:30", "durasi": "45 menit", "mata_pelajaran": "Istirahat", "guru": "Sholat Dhuha"},
+        {"jam_mulai": "09:30", "jam_selesai": "11:15", "durasi": "1 jam 45 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"},
+        {"jam_mulai": "11:15", "jam_selesai": "12:15", "durasi": "1 jam", "mata_pelajaran": "Sholat", "guru": "Dhuhur"},
+        {"jam_mulai": "12:15", "jam_selesai": "14:00", "durasi": "1 jam 45 menit", "mata_pelajaran": "Produktif DPB Lanjutan", "guru": "Bu Titin"}
+      ]
+    }
+  }
+}

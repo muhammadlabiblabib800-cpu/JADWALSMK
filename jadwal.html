@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Pelajaran - SMK Muhammadiyah 10 Mantup</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22></text></svg>">
+</head>
+<body>
+    <!-- Header & Navigasi -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <div class="logo-icon">
+                <img src="2.jpg" alt="Logo SMKM10M">
+</div>
+                <div class="logo-text">
+                    <h1>SMKM10M</h1>
+                    <p>SMK Muhammadiyah 10 Mantup</p>
+                </div>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li class="nav-item active"><a href="jadwal.html"><i class="fas fa-calendar-alt"></i> Jadwal</a></li>
+                    <li class="nav-item"><a href="kontak.html"><i class="fas fa-address-book"></i> Kontak</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Jadwal Pelajaran</h2>
+                <p>Lihat jadwal pelajaran berdasarkan kelas dan jurusan yang dipilih</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Pilihan Kelas & Jurusan -->
+            <div class="selection-info">
+                <div class="selection-card">
+                    <div class="selection-header">
+                        <h3><i class="fas fa-calendar-check"></i> Jadwal Terpilih</h3>
+                        <button class="change-btn" id="change-selection-btn">Ganti Kelas/Jurusan</button>
+                    </div>
+                    <div class="selection-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Kelas:</span>
+                            <span class="detail-value" id="kelas-display">-</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Jurusan:</span>
+                            <span class="detail-value" id="jurusan-display">-</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Diperbarui:</span>
+                            <span class="detail-value" id="update-time">-</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Jadwal Cards -->
+            <div class="jadwal-container">
+                <div class="section-title">
+                    <h4><i class="fas fa-list-alt"></i> Jadwal Pelajaran per Hari</h4>
+                    <p>Geser horizontal untuk melihat semua pelajaran pada hari tersebut</p>
+                </div>
+                
+                <div class="hari-cards" id="hari-cards-container">
+                    <!-- Jadwal cards akan diisi oleh JavaScript -->
+                    <div class="loading">
+                        <div class="spinner"></div>
+                        <p>Memuat jadwal...</p>
+                    </div>
+                </div>
+                
+                <!-- Pesan jika tidak ada jadwal -->
+                <div class="no-schedule hidden" id="no-schedule-message">
+                    <div class="no-schedule-icon">
+                        <i class="fas fa-calendar-times"></i>
+                    </div>
+                    <h5>Jadwal Belum Tersedia</h5>
+                    <p>Jadwal untuk kelas dan jurusan ini belum tersedia. Silakan hubungi admin sekolah.</p>
+                </div>
+            </div>
+
+            <!-- Informasi Tambahan -->
+            <div class="jadwal-info">
+                <div class="info-box">
+                    <h5><i class="fas fa-lightbulb"></i> Informasi Jadwal</h5>
+                    <ul>
+                        <li>Jadwal dapat berubah sewaktu-waktu sesuai kebijakan sekolah.</li>
+                        <li>Jam pelajaran dimulai pukul 07:00 WIB dan berakhir pukul 16:00 WIB.</li>
+                        <li>Setiap jam pelajaran berdurasi 45 menit dengan istirahat 15 menit di antara jam.</li>
+                        <li>Hubungi wali kelas atau guru piket untuk informasi lebih lanjut.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                    <img src="2.jpg" alt="Logo SMKM10M">
+</div>
+                    <div class="logo-text">
+                        <h4>SMKM10M</h4>
+                        <p>SMK Muhammadiyah 10 Mantup</p>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <p><i class="fas fa-map-marker-alt"></i> Jl. Pendidikan No. 10, Mantup, Lamongan</p>
+                    <p><i class="fas fa-clock"></i> Senin - Jumat, 07:00 - 16:00 WIB</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SMK Muhammadiyah 10 Mantup. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Script khusus untuk halaman jadwal
+        document.addEventListener('DOMContentLoaded', function() {
+            // Ambil data dari localStorage
+            let selectedKelas = localStorage.getItem('selectedKelas');
+            let selectedJurusan = localStorage.getItem('selectedJurusan');
+            
+            // Jika tidak ada data, redirect ke home
+            if (!selectedKelas || !selectedJurusan) {
+                window.location.href = 'index.html';
+                return;
+            }
+            
+            // Tampilkan data yang dipilih
+            document.getElementById('kelas-display').textContent = 'Kelas ' + selectedKelas;
+            document.getElementById('jurusan-display').textContent = selectedJurusan;
+            document.getElementById('update-time').textContent = new Date().toLocaleDateString('id-ID', {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+            
+            // Event listener untuk tombol ganti pilihan
+            document.getElementById('change-selection-btn').addEventListener('click', function() {
+                window.location.href = 'index.html';
+            });
+            
+            // Muat data jadwal dari JSON
+            fetch('jadwal.json')
+                .then(response => response.json())
+                .then(data => {
+                    // Sembunyikan loading
+                    document.querySelector('.loading').style.display = 'none';
+                    
+                    // Cek apakah data tersedia untuk kelas dan jurusan yang dipilih
+                    if (data[selectedKelas] && data[selectedKelas][selectedJurusan]) {
+                        const jadwalData = data[selectedKelas][selectedJurusan];
+                        const hariList = ['Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat'];
+                        const container = document.getElementById('hari-cards-container');
+                        
+                        // Kosongkan container
+                        container.innerHTML = '';
+                        
+                        // Buat card untuk setiap hari
+                        hariList.forEach(hari => {
+                            const card = document.createElement('div');
+                            card.className = 'hari-card';
+                            
+                            // Header card
+                            const cardHeader = document.createElement('div');
+                            cardHeader.className = 'hari-card-header';
+                            cardHeader.innerHTML = `<h5>${hari}</h5>`;
+                            
+                            // Body card
+                            const cardBody = document.createElement('div');
+                            cardBody.className = 'hari-card-body';
+                            
+                            // Cek apakah ada jadwal untuk hari ini
+                            if (jadwalData[hari] && jadwalData[hari].length > 0) {
+                                const jadwalList = document.createElement('ul');
+                                jadwalList.className = 'jadwal-list';
+                                
+                                jadwalData[hari].forEach((pelajaran, index) => {
+                                    const listItem = document.createElement('li');
+                                    listItem.className = 'jadwal-item';
+                                    
+                                    // Tambah nomor urut dan pelajaran
+                                    const waktu = index + 1; // Asumsi jam ke-1, 2, dst
+                                    listItem.innerHTML = `
+                                        <div class="jam-pelajaran">Jam ke-${waktu} (${waktu === 1. ? '07:00' : waktu === 2. ? '07:45' : waktu === 3. ? '08:30' : waktu === 4. ? '09:15' : waktu === 5. ? '10:00' : waktu === 6. ? '10:45' : waktu === 7. ? '11:30' : '12:15'})</div>
+                                        <div class="mata-pelajaran">${pelajaran}</div>
+                                    `;
+                                    
+                                    jadwalList.appendChild(listItem);
+                                });
+                                
+                                cardBody.appendChild(jadwalList);
+                            } else {
+                                // Tidak ada jadwal untuk hari ini
+                                const noJadwal = document.createElement('div');
+                                noJadwal.className = 'no-jadwal';
+                                noJadwal.innerHTML = `
+                                    <i class="fas fa-calendar-minus"></i>
+                                    <p>Tidak ada jadwal pelajaran</p>
+                                `;
+                                cardBody.appendChild(noJadwal);
+                            }
+                            
+                            // Gabungkan semua elemen
+                            card.appendChild(cardHeader);
+                            card.appendChild(cardBody);
+                            container.appendChild(card);
+                        });
+                    } else {
+                        // Tampilkan pesan tidak ada jadwal
+                        document.getElementById('no-schedule-message').classList.remove('hidden');
+                    }
+                })
+                .catch(error => {
+                    console.error('Error loading schedule data:', error);
+                    document.querySelector('.loading').innerHTML = `
+                        <div class="error-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <p>Gagal memuat jadwal. Silakan coba lagi nanti.</p>
+                    `;
+                });
+            
+            // Hamburger menu untuk mobile
+            const hamburger = document.querySelector('.hamburger');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            hamburger.addEventListener('click', function() {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+            
+            // Tutup menu mobile saat klik link
+            document.querySelectorAll('.nav-item a').forEach(item => {
+                item.addEventListener('click', function() {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

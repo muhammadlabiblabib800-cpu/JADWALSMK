@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Muhammadiyah 10 Mantup - Jadwal Pelajaran</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="logo.png" type="image/png">
+</head>
+<body>
+    <!-- Header & Navigasi -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <div class="logo-icon">
+    <img src="2.jpg" alt="Logo SMKM10M">
+</div>
+                <div class="logo-text">
+                    <h1>SMKM10M</h1>
+                    <p>SMK Muhammadiyah 10 Mantup</p>
+                </div>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li class="nav-item active"><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li class="nav-item"><a href="jadwal.html"><i class="fas fa-calendar-alt"></i> Jadwal</a></li>
+                    <li class="nav-item"><a href="kontak.html"><i class="fas fa-address-book"></i> Kontak</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Jadwal Pelajaran SMK Muhammadiyah 10 Mantup</h2>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="page-title">
+                <h3>Pilih Kelas dan Jurusan</h3>
+        
+            </div>
+
+            <!-- Kelas Selection -->
+            <div class="kelas-section">
+                <div class="section-title">
+                    <h4><i class="fas fa-graduation-cap"></i> Kelas</h4>
+                </div>
+                <div class="kelas-buttons">
+                    <button class="kelas-btn" data-kelas="X">Kelas X</button>
+                    <button class="kelas-btn" data-kelas="XI">Kelas XI</button>
+                    <button class="kelas-btn" data-kelas="XII">Kelas XII</button>
+                </div>
+            </div>
+
+            <!-- Jurusan Selection (Hidden by default) -->
+            <div class="jurusan-section hidden">
+                <div class="section-title">
+                    <h4><i class="fas fa-book"></i> Jurusan</h4>
+                    <p>Kelas: <span id="selected-kelas-text">-</span></p>
+                </div>
+                <div class="jurusan-buttons">
+                    <!-- Jurusan buttons will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Info Section -->
+            <div class="info-section">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <div class="info-content">
+                        <h5>Informasi Penting</h5>
+                        <p>Website ini menampilkan jadwal pelajaran untuk semua kelas dan jurusan di SMK Muhammadiyah 10 Mantup. Jadwal dapat diubah oleh admin melalui file JSON tanpa mengubah kode website.</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <div class="info-content">
+                        <h5>Jadwal Terupdate</h5>
+                        <p>Pastikan Anda melihat jadwal terbaru setiap minggu. Jadwal dapat berubah sesuai dengan kebijakan sekolah dan kondisi yang ada.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+    <img src="2.jpg" alt="Logo SMKM10M">
+</div>
+                    <div class="logo-text">
+                        <h4>SMKM10M</h4>
+                        <p>SMK Muhammadiyah 10 Mantup</p>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <p><i class="fas fa-map-marker-alt"></i> Jl. Pendidikan No. 10, Mantup, Lamongan</p>
+                    <p><i class="fas fa-clock"></i> Senin - Jumat, 07:00 - 16:00 WIB</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SMK Muhammadiyah 10 Mantup. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Script khusus untuk halaman home
+        document.addEventListener('DOMContentLoaded', function() {
+            // Kelas button event listeners
+            const kelasButtons = document.querySelectorAll('.kelas-btn');
+            const jurusanSection = document.querySelector('.jurusan-section');
+            const selectedKelasText = document.getElementById('selected-kelas-text');
+            const jurusanButtonsContainer = document.querySelector('.jurusan-buttons');
+            
+            // Daftar jurusan yang tersedia
+            const jurusanList = ['TKR', 'TPM', 'TKJ', 'DPB'];
+            
+            // Event listener untuk tombol kelas
+            kelasButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const selectedKelas = this.getAttribute('data-kelas');
+                    
+                    // Update teks kelas yang dipilih
+                    selectedKelasText.textContent = this.textContent;
+                    
+                    // Tampilkan section jurusan
+                    jurusanSection.classList.remove('hidden');
+                    
+                    // Hapus semua jurusan button yang ada
+                    jurusanButtonsContainer.innerHTML = '';
+                    
+                    // Buat tombol jurusan
+                    jurusanList.forEach(jurusan => {
+                        const jurusanButton = document.createElement('button');
+                        jurusanButton.className = 'jurusan-btn';
+                        jurusanButton.textContent = jurusan;
+                        jurusanButton.setAttribute('data-jurusan', jurusan);
+                        jurusanButton.setAttribute('data-kelas', selectedKelas);
+                        
+                        jurusanButton.addEventListener('click', function() {
+                            const kelas = this.getAttribute('data-kelas');
+                            const jurusan = this.getAttribute('data-jurusan');
+                            
+                            // Simpan ke localStorage untuk digunakan di halaman jadwal
+                            localStorage.setItem('selectedKelas', kelas);
+                            localStorage.setItem('selectedJurusan', jurusan);
+                            
+                            // Redirect ke halaman jadwal
+                            window.location.href = 'jadwal.html';
+                        });
+                        
+                        jurusanButtonsContainer.appendChild(jurusanButton);
+                    });
+                    
+                    // Scroll ke jurusan section
+                    jurusanSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                });
+            });
+            
+            // Hamburger menu untuk mobile
+            const hamburger = document.querySelector('.hamburger');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            hamburger.addEventListener('click', function() {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+            
+            // Tutup menu mobile saat klik link
+            document.querySelectorAll('.nav-item a').forEach(item => {
+                item.addEventListener('click', function() {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
